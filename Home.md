@@ -234,6 +234,10 @@ interface KafkaClientConfig {
 }
 ```
 
+## API Reference
+
+> For detailed API documentation, see the [Complete API Reference](https://github.com/inaiat/kafka-crab-js/wiki/Kafka-Crab-JS-API-Reference)
+
 > **Note**: All configuration attributes in the `configuration` object are passed directly to librdkafka. 
 > For a complete list of available options, refer to the [librdkafka Configuration Properties](https://docs.confluent.io/platform/current/clients/librdkafka/html/md_CONFIGURATION.html).
 
